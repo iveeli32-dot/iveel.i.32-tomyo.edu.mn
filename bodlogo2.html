@@ -1,0 +1,32 @@
+<html>
+
+    <head>
+       <h1> 1.Гараас өгөгдсөн бүхэл тоонд 2-ын цифр хэдэн ширхэг байгаа тоол</h1>
+        <style>
+    body{
+        background-color: rgb(40, 253, 218);
+    }
+    a{
+        text-decoration: none;
+        padding: 20px;
+    }
+</style>
+    </head>
+    <body>
+        <a href="2.html">Бодлого2</a>
+        <a href="1.html">Бодлого1</a><br>
+        <input type="number" id="a"/><br>
+        <button onclick="l()">Click</button>
+        <p id="demo"></p>
+        <script>
+             function l(){
+                var n, s=0, i;
+                n=Number(document.getElementById("a").value);
+                for(i=1; i<=n; i++){
+                    s=s+i;
+                }
+                document.getElementById("demo").innerHTML=s;
+             }
+        </script>
+    </body>
+</html>
